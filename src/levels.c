@@ -74,7 +74,7 @@ int cmd_levels(const char *csv_path) {
             return 1;
         }
 
-        latency = measure_latency(start, n_accesses, reps);
+        latency = chase_ns_per_access(start, n_accesses);
 
         cycles = latency * assumed_GHz;
 
